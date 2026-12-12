@@ -1,6 +1,6 @@
 # Social media
 
-<sub>Taddicons 0.3.2 · Documents & messages · 90 icons</sub>
+<sub>Taddicons 0.3.3 · Documents & messages · 92 icons</sub>
 
 Posts, replies, threads and captions for the networks, written for regular people, not influencers.
 
@@ -124,6 +124,10 @@ Posts, replies, threads and captions for the networks, written for regular peopl
 <td align="center" width="16%"><img src="../svg/mark/sm-posting-schedule-change-post.svg" width="44" height="44" alt="Tell followers your posting schedule is changing"><br><sub><b>Tell followers your posting schedule is changing</b></sub><br><sub><code>sm-posting-schedule-change-post</code></sub></td>
 <td align="center" width="16%"><img src="../svg/mark/sm-paid-partnership-ended-post.svg" width="44" height="44" alt="Tell followers a paid partnership has ended"><br><sub><b>Tell followers a paid partnership has ended</b></sub><br><sub><code>sm-paid-partnership-ended-post</code></sub></td>
 <td align="center" width="16%"><img src="../svg/mark/sm-members-only-content-launch-post.svg" width="44" height="44" alt="Announce members-only content for your supporters"><br><sub><b>Announce members-only content for your supporters</b></sub><br><sub><code>sm-members-only-content-launch-post</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="16%"><img src="../svg/mark/thread-post.svg" width="44" height="44" alt="Thread: one idea in a run of short posts"><br><sub><b>Thread: one idea in a run of short posts</b></sub><br><sub><code>thread-post</code></sub></td>
+<td align="center" width="16%"><img src="../svg/mark/carousel-post.svg" width="44" height="44" alt="Carousel: swipe-through slides for a post"><br><sub><b>Carousel: swipe-through slides for a post</b></sub><br><sub><code>carousel-post</code></sub></td>
 </tr>
 </table>
 

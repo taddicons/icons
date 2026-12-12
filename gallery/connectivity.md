@@ -1,6 +1,6 @@
 # Network & cloud
 
-<sub>Taddicons 0.3.2 · Interface · 82 icons</sub>
+<sub>Taddicons 0.3.3 · Interface · 82 icons</sub>
 
 Wi-Fi, signal, cloud, servers, databases and links.
 

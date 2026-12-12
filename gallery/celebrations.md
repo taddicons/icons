@@ -1,6 +1,6 @@
 # Holidays & celebrations
 
-<sub>Taddicons 0.3.2 · People & society · 67 icons</sub>
+<sub>Taddicons 0.3.3 · People & society · 67 icons</sub>
 
 Parties, gifts, seasons and festivities.
 

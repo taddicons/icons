@@ -1,6 +1,6 @@
 # Musical instruments
 
-<sub>Taddicons 0.3.2 · Science, sport & play · 38 icons</sub>
+<sub>Taddicons 0.3.3 · Science, sport & play · 38 icons</sub>
 
 Strings, keys, drums, brass, wind and notation.
 

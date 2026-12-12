@@ -3,6 +3,12 @@
 All notable changes to Taddicons. The project follows [Semantic Versioning](https://semver.org); icon names and
 webfont code points stay the same from one release to the next.
 
+## 0.3.3 (2026-12-12)
+
+Eight new icons for Taddi's newest document types: thread-post, carousel-post, slide-deck, one-page-summary,
+award-certificate, short-story, poem and screenplay-scene. Every other icon, name and webfont code point is unchanged;
+15,895 icons in all.
+
 ## 0.3.2 (2026-11-17)
 
 Second quality review: 266 icons redrawn. Icons that shared one outline (boxes, houses, phones, calendars) now each have

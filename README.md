@@ -17,15 +17,15 @@
 </p>
 
 <p align="center">
-  <b><!-- count -->15,887<!-- /count --> outline icons in one calm style.</b><br>
+  <b><!-- count -->15,895<!-- /count --> outline icons in one calm style.</b><br>
   Every interface symbol, an icon for every kind of document people write, and the specialist icons other sets leave out,<br>
   from lab glassware and dental tools to plumbing valves and sailing knots. Free under the MIT License.
 </p>
 
 <p align="center">
-  <a href="https://taddicons.com"><img src="https://img.shields.io/badge/icons-15%2C887-f25e3a?style=flat-square" alt="15,887 icons"></a>
+  <a href="https://taddicons.com"><img src="https://img.shields.io/badge/icons-15%2C895-f25e3a?style=flat-square" alt="15,895 icons"></a>
   <a href="#formats"><img src="https://img.shields.io/badge/formats-SVG%20%C2%B7%20font%20%C2%B7%20PNG%20%C2%B7%20WebP%20%C2%B7%20AVIF%20%C2%B7%20ICO-444?style=flat-square" alt="Formats"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.3.2-444?style=flat-square" alt="Version 0.3.2"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.3.3-444?style=flat-square" alt="Version 0.3.3"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-444?style=flat-square" alt="MIT License"></a>
 </p>
 
@@ -48,7 +48,7 @@ Taddicons started as one icon for every kind of document [Taddi](https://taddi.a
 it into a complete icon set: the interface icons every app needs, and thousands of specialist icons for the work and
 life people actually write about.
 
-- **<!-- count -->15,887<!-- /count --> icons in <!-- categories-count -->177<!-- /categories-count --> categories, in eight sections.** Documents and messages; interface (arrows, controls,
+- **<!-- count -->15,895<!-- /count --> icons in <!-- categories-count -->177<!-- /categories-count --> categories, in eight sections.** Documents and messages; interface (arrows, controls,
   text, files, communication, devices, media, design, code, charts, security, time, shapes, maths); business (office,
   commerce, finance, logistics, property); people (people, hands, accessibility, emoji, celebrations, faith, society);
   everyday life (health, dental, veterinary, beauty, baby, household, kitchen, food, clothing, education); science and
@@ -60,7 +60,7 @@ life people actually write about.
 - **Families you can read.** Cards are a card set down at a slight angle, invitations a card rising from an envelope,
   social posts a rounded square, and formal documents a page with a folded corner. The picture inside tells you the topic.
 - **Every format you need.** SVG files in three colourings, an SVG sprite, a webfont with CSS classes and ligatures, and
-  PNG, WebP, AVIF and ICO files in five sizes (in the [release downloads](https://github.com/taddicons/icons/releases/tag/v0.3.2)).
+  PNG, WebP, AVIF and ICO files in five sizes (in the [release downloads](https://github.com/taddicons/icons/releases/tag/v0.3.3)).
 - **Made to be found.** Every icon has a section, a category and search keywords in [`icons.json`](icons.json); the
   document icons also have a frequency tier, a document kind and the channels they are sent on.
 - **Free.** MIT licensed, for personal and commercial work.
@@ -86,7 +86,7 @@ colour of the text around them when you place them inline.
 
 ### SVG sprite
 
-One request for all <!-- count -->15,887<!-- /count --> icons. Each icon is a `<symbol>` with the icon's name as its id; the line style comes from the
+One request for all <!-- count -->15,895<!-- /count --> icons. Each icon is a `<symbol>` with the icon's name as its id; the line style comes from the
 `<svg>` that uses it, so you can change colour and weight with CSS.
 
 ```html
@@ -99,7 +99,7 @@ One request for all <!-- count -->15,887<!-- /count --> icons. Each icon is a `<
 ### Webfont
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/taddicons/icons@0.3.2/font/taddicons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/taddicons/icons@0.3.3/font/taddicons.min.css">
 
 <i class="ti ti-wedding-invitation"></i>
 <i class="ti ti-2x ti-gradient ti-thank-you-note"></i>
@@ -112,14 +112,14 @@ The SVGs work as images anywhere, in two ready-made colourings besides the outli
 gradient on a transparent background) and `mark` (the official mark: the gradient icon on a light circle):
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/taddicons/icons@0.3.2/svg/mark/moving-announcement.svg" width="64" height="64" alt="Moving announcement">
+<img src="https://cdn.jsdelivr.net/gh/taddicons/icons@0.3.3/svg/mark/moving-announcement.svg" width="64" height="64" alt="Moving announcement">
 ```
 
-PNG, WebP and AVIF at 32 to 512 px and an ICO for every icon are in the [release downloads](https://github.com/taddicons/icons/releases/tag/v0.3.2), one ZIP per format,
+PNG, WebP and AVIF at 32 to 512 px and an ICO for every icon are in the [release downloads](https://github.com/taddicons/icons/releases/tag/v0.3.3), one ZIP per format,
 sorted as `<format>/<colouring>/<size>/<name>.<ext>`.
 
 Every file in this repository is on the jsDelivr CDN at
-`https://cdn.jsdelivr.net/gh/taddicons/icons@0.3.2/<path>`, for example `.../svg/outline/lease-agreement.svg`.
+`https://cdn.jsdelivr.net/gh/taddicons/icons@0.3.3/<path>`, for example `.../svg/outline/lease-agreement.svg`.
 
 ## Formats
 
@@ -130,15 +130,15 @@ Every file in this repository is on the jsDelivr CDN at
 | [`svg/mark`](svg/mark) | SVG | Gradient icon on the light circle | scalable, 40 px grid | Avatars, list markers, docs |
 | [`sprite`](sprite) | SVG sprite | from the page | scalable | Many icons on one page with one request |
 | [`font`](font) | WOFF2, WOFF, TTF, CSS, SCSS, JSON | text colour, or the gradient helpers | scalable | `<i class="ti ti-…">`, ligatures |
-| [Release](https://github.com/taddicons/icons/releases/tag/v0.3.2) `png` | PNG | `gradient`, `mark` | 32, 64, 128, 256, 512 | Email, documents, anything without SVG |
-| [Release](https://github.com/taddicons/icons/releases/tag/v0.3.2) `webp` | WebP (lossless) | `gradient`, `mark` | 32, 64, 128, 256, 512 | Small files for the web |
-| [Release](https://github.com/taddicons/icons/releases/tag/v0.3.2) `avif` | AVIF | `gradient`, `mark` | 32, 64, 128, 256, 512 | The smallest files for modern browsers |
-| [Release](https://github.com/taddicons/icons/releases/tag/v0.3.2) `ico` | ICO (PNG frames) | `mark` | 16, 24, 32, 48, 64, 128, 256 in one file | Favicons, Windows |
+| [Release](https://github.com/taddicons/icons/releases/tag/v0.3.3) `png` | PNG | `gradient`, `mark` | 32, 64, 128, 256, 512 | Email, documents, anything without SVG |
+| [Release](https://github.com/taddicons/icons/releases/tag/v0.3.3) `webp` | WebP (lossless) | `gradient`, `mark` | 32, 64, 128, 256, 512 | Small files for the web |
+| [Release](https://github.com/taddicons/icons/releases/tag/v0.3.3) `avif` | AVIF | `gradient`, `mark` | 32, 64, 128, 256, 512 | The smallest files for modern browsers |
+| [Release](https://github.com/taddicons/icons/releases/tag/v0.3.3) `ico` | ICO (PNG frames) | `mark` | 16, 24, 32, 48, 64, 128, 256 in one file | Favicons, Windows |
 | [`icons.json`](icons.json) | JSON | | | Names, titles, sections, categories, keywords, code points |
 | [`gallery`](gallery) | Markdown, HTML | | | One page per category, and the whole set on one searchable page |
 
-With <!-- count -->15,887<!-- /count --> icons the raster files (about a gigabyte) no longer live in the repository: each format is one ZIP in the
-[release downloads](https://github.com/taddicons/icons/releases/tag/v0.3.2), sorted as `<format>/<colouring>/<size>/<name>.<ext>`:
+With <!-- count -->15,895<!-- /count --> icons the raster files (about a gigabyte) no longer live in the repository: each format is one ZIP in the
+[release downloads](https://github.com/taddicons/icons/releases/tag/v0.3.3), sorted as `<format>/<colouring>/<size>/<name>.<ext>`:
 
 ```
 taddicons/
@@ -263,7 +263,7 @@ a name: `role="img"` and `aria-label="…"` on the `<svg>`, or `alt` on the `<im
 <!-- categories:start -->
 ### Documents & messages
 
-One icon for every kind of document Taddi writes. 10,447 icons.
+One icon for every kind of document Taddi writes. 10,455 icons.
 
 | | Category | Icons | What it covers |
 |:-:|---|--:|---|
@@ -277,7 +277,7 @@ One icon for every kind of document Taddi writes. 10,447 icons.
 | <img src="svg/mark/payment-plan-request.svg" width="28" height="28" alt=""> | [Money and bills](gallery/money.md) | 90 | Invoices, reminders, payment plans, claims and money between friends. |
 | <img src="svg/mark/deposit-return-request.svg" width="28" height="28" alt=""> | [Home and renting](gallery/housing.md) | 90 | Landlords, tenants, neighbours and moving. |
 | <img src="svg/mark/job-offer-acceptance.svg" width="28" height="28" alt=""> | [Work and jobs](gallery/work.md) | 90 | Applications, requests and messages at work. |
-| <img src="svg/mark/appointment-reminder.svg" width="28" height="28" alt=""> | [Small business and side hustle](gallery/business.md) | 90 | Everything a small shop, freelancer or club treasurer sends to customers. |
+| <img src="svg/mark/appointment-reminder.svg" width="28" height="28" alt=""> | [Small business and side hustle](gallery/business.md) | 92 | Everything a small shop, freelancer or club treasurer sends to customers. |
 | <img src="svg/mark/marketplace-listing.svg" width="28" height="28" alt=""> | [Buy and sell](gallery/selling.md) | 92 | Listings and messages for selling and buying things online. |
 | <img src="svg/mark/extension-request.svg" width="28" height="28" alt=""> | [School and learning](gallery/school.md) | 90 | For students, parents and teachers. |
 | <img src="svg/mark/medical-bill-dispute.svg" width="28" height="28" alt=""> | [Health and care](gallery/health.md) | 90 | Doctors, records, insurance and caring for someone. |
@@ -285,7 +285,7 @@ One icon for every kind of document Taddi writes. 10,447 icons.
 | <img src="svg/mark/demand-letter.svg" width="28" height="28" alt=""> | [Agreements and legal](gallery/legal.md) | 90 | Simple agreements, consents and formal notices; complex matters go to a lawyer. |
 | <img src="svg/mark/fundraising-letter.svg" width="28" height="28" alt=""> | [Community and clubs](gallery/community.md) | 93 | Clubs, teams, neighbours, volunteers and causes. |
 | <img src="svg/mark/digital-postcard.svg" width="28" height="28" alt=""> | [Travel](gallery/travel.md) | 90 | Bookings, hosts, plans and postcards. |
-| <img src="svg/mark/pinned-intro-post.svg" width="28" height="28" alt=""> | [Social media](gallery/social-media.md) | 90 | Posts, replies, threads and captions for the networks, written for regular people, not influencers. |
+| <img src="svg/mark/pinned-intro-post.svg" width="28" height="28" alt=""> | [Social media](gallery/social-media.md) | 92 | Posts, replies, threads and captions for the networks, written for regular people, not influencers. |
 | <img src="svg/mark/recruiter-reply.svg" width="28" height="28" alt=""> | [Jobs and careers](gallery/jobs-careers.md) | 90 | Everything between looking for work and leaving it: outreach, follow-ups, negotiation, references and moves. |
 | <img src="svg/mark/supervisor-meeting-request.svg" width="28" height="28" alt=""> | [Academia and research](gallery/academia.md) | 90 | Students, supervisors and researchers: requests, extensions, appeals, applications and thanks. |
 | <img src="svg/mark/brand-collab-pitch.svg" width="28" height="28" alt=""> | [Creators and makers](gallery/creators.md) | 90 | Pitches, collaboration asks, sponsor replies and fan messages for people who make things and share them. |
@@ -303,11 +303,11 @@ One icon for every kind of document Taddi writes. 10,447 icons.
 | <img src="svg/mark/op-ed-pitch.svg" width="28" height="28" alt=""> | [Press and public voice](gallery/press.md) | 90 | Talking to journalists, editors and the public: pitches, corrections, statements and letters to the editor. |
 | <img src="svg/mark/rental-host-welcome.svg" width="28" height="28" alt=""> | [Hospitality and stays](gallery/hospitality.md) | 90 | Hosting and staying: guests, rentals, restaurants, hotels and holiday homes. |
 | <img src="svg/mark/volunteer-role-description.svg" width="28" height="28" alt=""> | [Nonprofits and volunteering](gallery/nonprofits.md) | 90 | Charities, volunteers and community groups: asking for help, thanking and reporting. |
-| <img src="svg/mark/literary-agent-query.svg" width="28" height="28" alt=""> | [Arts and publishing](gallery/arts-publishing.md) | 90 | Writers, artists and musicians: submissions, queries, commissions, bios and thank-yous. |
+| <img src="svg/mark/literary-agent-query.svg" width="28" height="28" alt=""> | [Arts and publishing](gallery/arts-publishing.md) | 93 | Writers, artists and musicians: submissions, queries, commissions, bios and thank-yous. |
 | <img src="svg/mark/dating-app-first-message.svg" width="28" height="28" alt=""> | [Dating and relationships](gallery/dating-relationships.md) | 90 | Starting, deepening, repairing and ending relationships, with honesty and kindness. |
 | <img src="svg/mark/tell-family-of-death.svg" width="28" height="28" alt=""> | [Grief and memorial](gallery/grief-memorial.md) | 90 | Words for loss and remembering: telling people, asking for help, and honouring someone. |
 | <img src="svg/mark/compare-quotes-reply.svg" width="28" height="28" alt=""> | [Trades and home repairs](gallery/trades-documents.md) | 90 | Hiring, briefing and paying builders, plumbers, electricians and other trades, and what to do when it goes wrong. |
-| <img src="svg/mark/lunar-new-year-greeting.svg" width="28" height="28" alt=""> | [Celebrations of every culture](gallery/celebrations-documents.md) | 90 | Festivals, rites of passage and milestones from many cultures, written so anyone can send them to anyone. |
+| <img src="svg/mark/lunar-new-year-greeting.svg" width="28" height="28" alt=""> | [Celebrations of every culture](gallery/celebrations-documents.md) | 91 | Festivals, rites of passage and milestones from many cultures, written so anyone can send them to anyone. |
 | <img src="svg/mark/dentist-appointment-request.svg" width="28" height="28" alt=""> | [Health appointments and care](gallery/health-appointments.md) | 90 | Letters and messages to doctors, dentists, hospitals and clinics: booking, results, records, bills, access needs, thanks and complaints. |
 | <img src="svg/mark/tell-friend-struggling.svg" width="28" height="28" alt=""> | [Mental health and support](gallery/mental-health-support.md) | 90 | Gentle words for asking for help, checking in on others, therapy and work logistics, boundaries and recovery, without diagnosing anyone. |
 | <img src="svg/mark/nanny-trial-day-brief.svg" width="28" height="28" alt=""> | [Parenting babies and kids](gallery/parenting-babies-kids.md) | 90 | Notes for sitters, nurseries, teachers, doctors and other parents about the small children in your care, plus house rules and handover logistics. |
@@ -494,7 +494,7 @@ Tools, building, the trades, electronics, industry and crafts. 294 icons.
 | <img src="svg/mark/cnc-machine.svg" width="28" height="28" alt=""> | [Manufacturing & safety](gallery/industry.md) | 29 | Machines, production and workplace safety. |
 | <img src="svg/mark/sewing-machine.svg" width="28" height="28" alt=""> | [Sewing & crafts](gallery/crafts.md) | 31 | Sewing, knitting, paper, clay and handiwork. |
 
-**All: 15,887 icons in 177 categories.**
+**All: 15,895 icons in 177 categories.**
 <!-- categories:end -->
 
 ## Gallery

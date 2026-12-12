@@ -1,9 +1,9 @@
 {
  "name": "Taddicons emoji",
- "version": "0.3.2",
+ "version": "0.3.3",
  "style": "White sticker: the shape filled and edged in white, the lines in the Taddi gradient",
  "shortcode": ":<name>:",
- "count": 15887,
+ "count": 15895,
  "swap": "To swap a typed emoji: drop U+FE0F and the skin tone modifiers U+1F3FB to U+1F3FF, look it up in fromUnicode; then, for a ZWJ sequence, try again with 👨 and 👩 replaced by 🧑, and with a trailing ‍♀ or ‍♂ dropped (🙋‍♀️ becomes 🙋). No match: keep the typed emoji.",
  "groups": [
   {
@@ -258,7 +258,7 @@
     "official-uk",
     "official-us"
    ],
-   "count": 10447
+   "count": 10455
   }
  ],
  "fromUnicode": {
@@ -208671,6 +208671,110 @@
     "clue report",
     "insurance",
     "policy"
+   ]
+  },
+  {
+   "name": "slide-deck",
+   "title": "Slide deck: a title and one slide per idea",
+   "group": "taddi",
+   "keywords": [
+    "deck",
+    "slides",
+    "presentation",
+    "powerpoint",
+    "pitch",
+    "talk"
+   ]
+  },
+  {
+   "name": "one-page-summary",
+   "title": "One-pager: the whole case on a single page",
+   "group": "taddi",
+   "keywords": [
+    "one-pager",
+    "one page",
+    "summary",
+    "brief",
+    "fact sheet",
+    "overview"
+   ]
+  },
+  {
+   "name": "thread-post",
+   "title": "Thread: one idea in a run of short posts",
+   "group": "taddi",
+   "keywords": [
+    "thread",
+    "tweets",
+    "series",
+    "short posts",
+    "numbered posts",
+    "x"
+   ]
+  },
+  {
+   "name": "carousel-post",
+   "title": "Carousel: swipe-through slides for a post",
+   "group": "taddi",
+   "keywords": [
+    "carousel",
+    "slides",
+    "swipe",
+    "instagram",
+    "linkedin",
+    "post"
+   ]
+  },
+  {
+   "name": "short-story",
+   "title": "Short story",
+   "group": "taddi",
+   "keywords": [
+    "story",
+    "short story",
+    "fiction",
+    "tale",
+    "narrative",
+    "writing"
+   ]
+  },
+  {
+   "name": "poem",
+   "title": "Poem",
+   "group": "taddi",
+   "keywords": [
+    "poem",
+    "poetry",
+    "verse",
+    "rhyme",
+    "stanza",
+    "writing"
+   ]
+  },
+  {
+   "name": "screenplay-scene",
+   "title": "Screenplay scene",
+   "group": "taddi",
+   "keywords": [
+    "screenplay",
+    "script",
+    "scene",
+    "film",
+    "fountain",
+    "dialogue"
+   ]
+  },
+  {
+   "name": "award-certificate",
+   "title": "Certificate of thanks, completion or achievement",
+   "group": "taddi",
+   "keywords": [
+    "certificate",
+    "award",
+    "achievement",
+    "completion",
+    "thanks",
+    "recognition"
    ]
   }
  ]

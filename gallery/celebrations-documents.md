@@ -1,6 +1,6 @@
 # Celebrations of every culture
 
-<sub>Taddicons 0.3.2 · Documents & messages · 90 icons</sub>
+<sub>Taddicons 0.3.3 · Documents & messages · 91 icons</sub>
 
 Festivals, rites of passage and milestones from many cultures, written so anyone can send them to anyone.
 
@@ -124,6 +124,9 @@ Festivals, rites of passage and milestones from many cultures, written so anyone
 <td align="center" width="16%"><img src="../svg/mark/milestone-birthday-weekend-away-invite.svg" width="44" height="44" alt="Invite friends to a weekend away for a milestone birthday"><br><sub><b>Invite friends to a weekend away for a milestone birthday</b></sub><br><sub><code>milestone-birthday-weekend-away-invite</code></sub></td>
 <td align="center" width="16%"><img src="../svg/mark/festival-meal-invite-to-neighbours.svg" width="44" height="44" alt="Invite neighbours to share your festival meal"><br><sub><b>Invite neighbours to share your festival meal</b></sub><br><sub><code>festival-meal-invite-to-neighbours</code></sub></td>
 <td align="center" width="16%"><img src="../svg/mark/party-running-order-for-helpers.svg" width="44" height="44" alt="Share the party timings and jobs with your helpers"><br><sub><b>Share the party timings and jobs with your helpers</b></sub><br><sub><code>party-running-order-for-helpers</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="16%"><img src="../svg/mark/award-certificate.svg" width="44" height="44" alt="Certificate of thanks, completion or achievement"><br><sub><b>Certificate of thanks, completion or achievement</b></sub><br><sub><code>award-certificate</code></sub></td>
 </tr>
 </table>
 

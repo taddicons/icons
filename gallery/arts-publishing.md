@@ -1,6 +1,6 @@
 # Arts and publishing
 
-<sub>Taddicons 0.3.2 · Documents & messages · 90 icons</sub>
+<sub>Taddicons 0.3.3 · Documents & messages · 93 icons</sub>
 
 Writers, artists and musicians: submissions, queries, commissions, bios and thank-yous.
 
@@ -124,6 +124,11 @@ Writers, artists and musicians: submissions, queries, commissions, bios and than
 <td align="center" width="16%"><img src="../svg/mark/open-call-entry-fee-question.svg" width="44" height="44" alt="Ask an open call about its entry fee and selection terms"><br><sub><b>Ask an open call about its entry fee and selection terms</b></sub><br><sub><code>open-call-entry-fee-question</code></sub></td>
 <td align="center" width="16%"><img src="../svg/mark/anthology-contributor-acceptance-reply.svg" width="44" height="44" alt="Accept an invitation to appear in an anthology"><br><sub><b>Accept an invitation to appear in an anthology</b></sub><br><sub><code>anthology-contributor-acceptance-reply</code></sub></td>
 <td align="center" width="16%"><img src="../svg/mark/festival-appearance-fee-query.svg" width="44" height="44" alt="Ask a festival about the fee and travel costs for your appearance"><br><sub><b>Ask a festival about the fee and travel costs for your appearance</b></sub><br><sub><code>festival-appearance-fee-query</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="16%"><img src="../svg/mark/short-story.svg" width="44" height="44" alt="Short story"><br><sub><b>Short story</b></sub><br><sub><code>short-story</code></sub></td>
+<td align="center" width="16%"><img src="../svg/mark/poem.svg" width="44" height="44" alt="Poem"><br><sub><b>Poem</b></sub><br><sub><code>poem</code></sub></td>
+<td align="center" width="16%"><img src="../svg/mark/screenplay-scene.svg" width="44" height="44" alt="Screenplay scene"><br><sub><b>Screenplay scene</b></sub><br><sub><code>screenplay-scene</code></sub></td>
 </tr>
 </table>
 

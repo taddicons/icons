@@ -1,6 +1,6 @@
 # Small business and side hustle
 
-<sub>Taddicons 0.3.2 · Documents & messages · 90 icons</sub>
+<sub>Taddicons 0.3.3 · Documents & messages · 92 icons</sub>
 
 Everything a small shop, freelancer or club treasurer sends to customers.
 
@@ -124,6 +124,10 @@ Everything a small shop, freelancer or club treasurer sends to customers.
 <td align="center" width="16%"><img src="../svg/mark/key-contact-away-cover-notice.svg" width="44" height="44" alt="Tell clients who covers for you while you are away"><br><sub><b>Tell clients who covers for you while you are away</b></sub><br><sub><code>key-contact-away-cover-notice</code></sub></td>
 <td align="center" width="16%"><img src="../svg/mark/supplier-product-sample-request.svg" width="44" height="44" alt="Ask a supplier for product samples before you place an order"><br><sub><b>Ask a supplier for product samples before you place an order</b></sub><br><sub><code>supplier-product-sample-request</code></sub></td>
 <td align="center" width="16%"><img src="../svg/mark/client-files-return-note.svg" width="44" height="44" alt="Return a client's files and documents when a job ends"><br><sub><b>Return a client's files and documents when a job ends</b></sub><br><sub><code>client-files-return-note</code></sub></td>
+</tr>
+<tr>
+<td align="center" width="16%"><img src="../svg/mark/slide-deck.svg" width="44" height="44" alt="Slide deck: a title and one slide per idea"><br><sub><b>Slide deck: a title and one slide per idea</b></sub><br><sub><code>slide-deck</code></sub></td>
+<td align="center" width="16%"><img src="../svg/mark/one-page-summary.svg" width="44" height="44" alt="One-pager: the whole case on a single page"><br><sub><b>One-pager: the whole case on a single page</b></sub><br><sub><code>one-page-summary</code></sub></td>
 </tr>
 </table>
 
